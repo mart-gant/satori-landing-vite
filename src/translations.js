@@ -48,12 +48,7 @@ export const translations = {
     },
     mockups: {
       title: 'Podgląd aplikacji Satori',
-      subtitle: 'Test reakcji, profil poznawczy z analizą AI i spersonalizowane rekomendacje — wszystko w jednym miejscu.',
-      images: [
-        { alt: 'Test reakcji — mierzenie czasu reakcji na bodźce wzrokowe' },
-        { alt: 'Profil poznawczy — podsumowanie wyników i analizy Gemini AI' },
-        { alt: 'Rekomendacje — spersonalizowane rady i ćwiczenia' }
-      ]
+      subtitle: 'Zobacz, jak wygląda aplikacja Satori w akcji — od ekranu powitalnego po scenariusze społeczne.'
     },
     betaForm: {
       title: 'Zapisz się na wersję beta Satori',
@@ -110,12 +105,7 @@ export const translations = {
     },
     mockups: {
       title: 'Satori App Preview',
-      subtitle: 'Reaction test, cognitive profile with AI analysis, and personalized recommendations — all in one place.',
-      images: [
-        { alt: 'Reaction test — measuring reaction time to visual stimuli' },
-        { alt: 'Cognitive profile — summary of results and Gemini AI analysis' },
-        { alt: 'Recommendations — personalized advice and exercises' }
-      ]
+      subtitle: 'See how the Satori app looks in action — from the welcome screen to social scenarios.'
     },
     betaForm: {
       title: 'Sign up for Satori beta version',
